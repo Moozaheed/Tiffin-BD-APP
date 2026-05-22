@@ -1,0 +1,16 @@
+{
+  "name": "TiffinBD",
+  "displayName": "TiffinBD",
+  "expo": {
+    "name": "TiffinBD",
+    "slug": "tiffinbd",
+    "version": "1.0.0",
+    "platforms": ["android", "web"],
+    "android": {
+      "package": "com.tiffinbd"
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
